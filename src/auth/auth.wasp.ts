@@ -1,4 +1,4 @@
-import { type Auth, type Spec, page, route } from "@wasp.sh/spec";
+import { type Auth, type Spec, page, route } from "@wasp/spec";
 
 import { userSignupFields } from "./email/userSignupFields" with { type: "ref" };
 import { LoginPage } from "./email/LoginPage" with { type: "ref" };
