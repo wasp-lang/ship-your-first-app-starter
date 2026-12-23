@@ -1,16 +1,19 @@
 {
   "compilerOptions": {
-    "target": "ES2022",
+    "skipLibCheck": true,
+    "target": "ES2025",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
     "module": "esnext",
     "moduleResolution": "bundler",
     "jsx": "preserve",
-    "strict": true,
-    "isolatedModules": true,
-    "moduleDetection": "force",
-    "skipLibCheck": true,
     "allowJs": true,
     "noEmit": true,
-    "lib": ["ES2023"]
+    "lib": ["ES2025"],
+    "types": ["node"]
   },
   "include": ["**/*.wasp.ts", ".wasp/out/types/spec"]
 }
